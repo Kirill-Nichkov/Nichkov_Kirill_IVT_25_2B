@@ -1,0 +1,7 @@
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\obj\Debug\lab9.csproj.AssemblyReference.cache
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\obj\Debug\lab9.csproj.CoreCompileInputs.cache
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\bin\Debug\lab9.exe.config
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\bin\Debug\lab9.exe
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\bin\Debug\lab9.pdb
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\obj\Debug\lab9.exe
+C:\Users\Mi\Desktop\ДЗ\ООП\Лаба 9\lab9\obj\Debug\lab9.pdb
