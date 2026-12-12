@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Animals/Animals.csproj" />
+  <Project Path="Lab11/Lab11.csproj" />
+  <Project Path="Lab11.Tests/Lab11.Tests.csproj" />
+</Solution>
